@@ -43,7 +43,7 @@ QORUS is a consensus library. Quantova-Chain composes qtv-bft, qtv-sampler, and 
 
 ## Status
 
-At testnet. The stage one core, the one time sortition sampler, and the single signature finality certificate are complete and wired into the chain. The removed STARK stage is history.
+The stage one core, the one time sortition sampler, and the single signature finality certificate are complete and wired into the chain. The removed STARK stage is history.
 
 ## License
 
@@ -51,4 +51,4 @@ Dual licensed under Apache 2.0 and MIT. See `LICENSE-APACHE` and `LICENSE-MIT`.
 
 ## Security
 
-The Quantova stack has been independently audited by [NioLabs](https://niolabs.io), and the Quantova cryptography and chain are covered by a live public bug bounty with [HackenProof](https://hackenproof.com/programs/quantova) where independent security researchers continue to test the code for rewards. The chain is at testnet.
+The Quantova stack has been independently audited by [NioLabs](https://niolabs.io), and the Quantova cryptography and chain are covered by a live public bug bounty with [HackenProof](https://hackenproof.com/programs/quantova) where independent security researchers continue to test the code for rewards.
