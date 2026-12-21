@@ -29,8 +29,8 @@ dependencies = [
 
 [[package]]
 name = "qtv-crypto"
-version = "0.6.0"
-source = "git+https://github.com/Quantova/Q-Crypto.git?rev=38f41dede65ed1918e89402c61b711defe16ae26#38f41dede65ed1918e89402c61b711defe16ae26"
+version = "0.6.5"
+source = "git+https://github.com/Quantova/Q-Crypto.git?rev=fa3dbad6e27dadba952df9291b98e30c51f99ca9#fa3dbad6e27dadba952df9291b98e30c51f99ca9"
 
 [[package]]
 name = "qtv-sampler"
