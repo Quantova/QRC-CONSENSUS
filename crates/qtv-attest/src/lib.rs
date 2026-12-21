@@ -4,7 +4,6 @@
 #![allow(clippy::manual_is_multiple_of)]
 #![allow(clippy::type_complexity)]
 
-#[cfg(feature = "test-fixtures")]
 pub mod aggregate;
 pub mod attestation;
 pub mod attester;
